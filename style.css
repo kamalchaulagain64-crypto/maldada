@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #a9a1b5;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding: 16px;
+    background: rgba(0, 0, 0, 0.18);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav .navbtn {
+    border: none;
+    background: #fff;
+    border-radius: 999px;
+    padding: 10px 18px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+nav .navbtn:hover {
+    background:#16210e;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+nav .navbtn a {
+    color: #222;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav .navbtn:hover a {
+    color: #fff;
+}
+
+.imagecover {
+    width: 100%;
+    min-height: calc(100vh - 64px);
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/041/880/991/small/ai-generated-pic-artistic-depiction-of-sunflowers-under-a-vast-cloudy-sky-photo.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.imagecover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.22);
+}
+
+.imagecover img {
+    display: none;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px auto;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h2 {
+    text-align: right;
+    margin: 20px 40px 0;
+    color: #d6b41b;
+}
+
+.form {
+    width: min(400px, calc(100% - 40px));
+    margin: 40px auto;
+    padding: 28px 28px 24px;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 24px;
+    background: rgba(240, 240, 240, 0.95);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e4d5d5;
+    font-size: 16px;
+    border-radius: 12px;
+    background: #fff;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #de1b25;
+    box-shadow: 0 0 0 4px rgba(222, 27, 37, 0.12);
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #de1b25;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    width: 45%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: #b7141b;
+    transform: translateY(-1px);
+}
+
+table {
+    width: 100%;
+    margin: 16px auto;
+    border-collapse: collapse;
+    border: 1px solid #0f0f0f;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+
+th {
+    background: #f4f4f4;
+}
